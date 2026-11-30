@@ -287,7 +287,7 @@ Beyond the required experiments, this project explores the following (document e
 
 ## Author
 
-**`<Your Name>`** — [GitHub](https://github.com/<your-username>) · [LinkedIn](https://www.linkedin.com/in/<your-profile>)
+**`Carlos Broch Cubedo`** — [GitHub](https://github.com/<your-username>) · [LinkedIn](https://www.linkedin.com/in/<your-profile>)
 
 ## License
 
